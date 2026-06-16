@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pandit Ranganatha Sastry – Vedic Puja Services, Hyderabad</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Tiro+Telugu&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --saffron: #E8640A;
+    --deep-saffron: #C4500A;
+    --gold: #D4A017;
+    --gold-light: #F5D676;
+    --cream: #FDF6E3;
+    --dark-maroon: #3B0A0A;
+    --maroon: #6B1A1A;
+    --text: #2A1A0A;
+    --text-light: #6B5A3A;
+    --white: #FFFDF7;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: var(--dark-maroon);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 2rem;
+    border-bottom: 2px solid var(--gold);
+  }
+  .nav-brand {
+    font-family: 'Yatra One', cursive;
+    font-size: 1.2rem;
+    color: var(--gold-light);
+    letter-spacing: 0.5px;
+  }
+  .nav-links a {
+    color: var(--cream);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    opacity: 0.85;
+    transition: opacity 0.2s;
+  }
+  .nav-links a:hover { opacity: 1; color: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, var(--dark-maroon) 0%, var(--maroon) 50%, #8B2500 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6rem 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4A017' fill-opacity='0.06'%3E%3Cpath d='M30 0 L35 25 L60 30 L35 35 L30 60 L25 35 L0 30 L25 25Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+  .om-symbol {
+    font-size: 4rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    display: block;
+    text-shadow: 0 0 30px rgba(212,160,23,0.5);
+    animation: glow 3s ease-in-out infinite;
+  }
+  @keyframes glow {
+    0%, 100% { text-shadow: 0 0 20px rgba(212,160,23,0.4); }
+    50% { text-shadow: 0 0 50px rgba(212,160,23,0.8); }
+  }
+  .hero-telugu {
+    font-family: 'Tiro Telugu', serif;
+    font-size: 1.1rem;
+    color: var(--gold-light);
+    opacity: 0.85;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+  }
+  .hero h1 {
+    font-family: 'Yatra One', cursive;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero-subtitle {
+    font-size: 1rem;
+    color: var(--cream);
+    opacity: 0.75;
+    margin-bottom: 0.4rem;
+    font-weight: 300;
+  }
+  .hero-exp {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(212,160,23,0.15);
+    border: 1px solid var(--gold);
+    border-radius: 100px;
+    padding: 0.4rem 1.2rem;
+    color: var(--gold-light);
+    font-size: 0.9rem;
+    margin: 1rem 0 2rem;
+    font-weight: 500;
+  }
+  .hero-divider {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 1.5rem auto;
+  }
+  .hero-location {
+    font-size: 0.95rem;
+    color: var(--cream);
+    opacity: 0.7;
+  }
+  .hero-location span { color: var(--gold-light); }
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+    background: var(--saffron);
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 4px 20px rgba(232,100,10,0.4);
+  }
+  .hero-cta:hover { background: var(--deep-saffron); transform: translateY(-2px); }
+
+  /* ── SECTION BASE ── */
+  section { padding: 5rem 2rem; }
+  .section-label {
+    font-family: 'Tiro Telugu', serif;
+    font-size: 0.85rem;
+    color: var(--saffron);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-family: 'Yatra One', cursive;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    text-align: center;
+    color: var(--dark-maroon);
+    margin-bottom: 0.75rem;
+  }
+  .section-underline {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    margin: 0 auto 3rem;
+    border-radius: 2px;
+  }
+  .container { max-width: 1100px; margin: 0 auto; }
+
+  /* ── ABOUT ── */
+  .about-section { background: var(--white); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .about-avatar {
+    width: 100%;
+    aspect-ratio: 3/4;
+    background: linear-gradient(160deg, var(--saffron) 0%, var(--dark-maroon) 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+    color: rgba(255,255,255,0.3);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(60,10,10,0.2);
+  }
+  .about-avatar::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 40%;
+    background: linear-gradient(0deg, rgba(60,10,10,0.5), transparent);
+  }
+  .about-content h3 {
+    font-family: 'Yatra One', cursive;
+    font-size: 1.8rem;
+    color: var(--dark-maroon);
+    margin-bottom: 0.5rem;
+  }
+  .about-telugu {
+    font-family: 'Tiro Telugu', serif;
+    font-size: 0.95rem;
+    color: var(--saffron);
+    margin-bottom: 1.2rem;
+  }
+  .about-content p {
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+  }
+  .about-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+  }
+  .badge {
+    background: var(--cream);
+    border: 1px solid var(--gold);
+    color: var(--maroon);
+    padding: 0.3rem 0.8rem;
+    border-radius: 100px;
+    font-size: 0.8rem;
+    font-weight: 500;
+  }
+
+  /* ── SERVICES ── */
+  .services-section {
+    background: linear-gradient(180deg, var(--cream) 0%, #FFF0D6 100%);
+  }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .service-card {
+    background: var(--white);
+    border: 1px solid rgba(212,160,23,0.25);
+    border-radius: 8px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    transform: scaleX(0);
+    transition: transform 0.3s;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(60,10,10,0.12); }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-icon { font-size: 2.5rem; margin-bottom: 1rem; display: block; }
+  .service-name {
+    font-family: 'Yatra One', cursive;
+    font-size: 1.15rem;
+    color: var(--dark-maroon);
+    margin-bottom: 0.3rem;
+  }
+  .service-telugu {
+    font-family: 'Tiro Telugu', serif;
+    font-size: 0.85rem;
+    color: var(--saffron);
+    margin-bottom: 0.75rem;
+  }
+  .service-desc {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    line-height: 1.6;
+  }
+
+  /* ── BOOKING FORM ── */
+  .booking-section {
+    background: var(--dark-maroon);
+    color: var(--cream);
+  }
+  .booking-section .section-title { color: var(--gold-light); }
+  .booking-section .section-label { color: var(--gold); }
+  .booking-section .section-underline { background: linear-gradient(90deg, var(--gold), var(--saffron)); }
+  .booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: start;
+  }
+  .booking-info h3 {
+    font-family: 'Yatra One', cursive;
+    font-size: 1.4rem;
+    color: var(--gold-light);
+    margin-bottom: 1.5rem;
+  }
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .contact-icon {
+    font-size: 1.5rem;
+    min-width: 36px;
+    text-align: center;
+  }
+  .contact-detail { font-size: 0.9rem; line-height: 1.6; opacity: 0.85; }
+  .contact-detail strong { display: block; color: var(--gold-light); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.2rem; }
+  .wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #25D366;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    transition: opacity 0.2s;
+  }
+  .wa-btn:hover { opacity: 0.9; }
+  form { display: flex; flex-direction: column; gap: 1rem; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  label { font-size: 0.8rem; color: var(--gold-light); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.25rem; display: block; }
+  input, select, textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(212,160,23,0.3);
+    border-radius: 4px;
+    padding: 0.7rem 1rem;
+    color: var(--cream);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--gold);
+    background: rgba(255,255,255,0.09);
+  }
+  select option { background: var(--dark-maroon); color: var(--cream); }
+  textarea { resize: vertical; min-height: 100px; }
+  .submit-btn {
+    background: var(--saffron);
+    color: white;
+    border: none;
+    padding: 0.85rem 2rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    margin-top: 0.5rem;
+    font-family: 'Inter', sans-serif;
+  }
+  .submit-btn:hover { background: var(--deep-saffron); transform: translateY(-1px); }
+  .form-success {
+    display: none;
+    background: rgba(212,160,23,0.15);
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    padding: 1rem 1.5rem;
+    text-align: center;
+    color: var(--gold-light);
+    font-size: 0.95rem;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #1A0505;
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.82rem;
+    color: rgba(253,246,227,0.4);
+    border-top: 1px solid rgba(212,160,23,0.2);
+  }
+  footer span { color: var(--gold); opacity: 0.7; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .about-grid, .booking-grid, .form-row { grid-template-columns: 1fr; }
+    .about-avatar { aspect-ratio: 1; max-height: 280px; }
+    .nav-links { display: none; }
+    .booking-info { order: 2; }
+    form { order: 1; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">🕉 Pandit Ranganatha Sastry</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Book Now</a>
+    <a href="#booking">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="om-symbol">ॐ</span>
+  <p class="hero-telugu">శ్రీ గణేశాయ నమః</p>
+  <h1>Pandit<br/><span>Ranganatha Sastry</span></h1>
+  <p class="hero-subtitle">Vedic Purohit & Puja Specialist • Hyderabad</p>
+  <div class="hero-exp">⭐ 20+ Years of Sacred Service</div>
+  <div class="hero-divider"></div>
+  <p class="hero-location">Serving families across <span>Hyderabad & Secunderabad</span></p>
+  <a href="#booking" class="hero-cta">📅 Book a Puja</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <p class="section-label">గురించి • About</p>
+  <h2 class="section-title">Meet the Pandit</h2>
+  <div class="section-underline"></div>
+  <div class="about-grid">
+    <div class="about-avatar">🙏</div>
+    <div class="about-content">
+      <h3>Pandit Ranganatha Sastry</h3>
+      <p class="about-telugu">వేద పండితులు • పురోహితులు</p>
+      <p>With over <strong>20 years of experience</strong> in Vedic traditions and Hindu rituals, Pandit Ranganatha Sastry has been a trusted guide for hundreds of families across Hyderabad in performing sacred ceremonies with devotion, precision, and authenticity.</p>
+      <p>Deeply versed in Telugu, Sanskrit, and Vedic scriptures, he ensures each ritual is performed in the correct manner — bringing peace, prosperity, and divine blessings to every home and family he serves.</p>
+      <div class="about-badges">
+        <span class="badge">✅ 20+ Years Experience</span>
+        <span class="badge">🙏 Vedic Trained</span>
+        <span class="badge">📍 Hyderabad-based</span>
+        <span class="badge">🗣 Telugu & Sanskrit</span>
+        <span class="badge">🏠 Home Visits</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <p class="section-label">సేవలు • Our Services</p>
+  <h2 class="section-title">Sacred Puja Services</h2>
+  <div class="section-underline"></div>
+  <div class="services-grid">
+
+    <div class="service-card">
+      <span class="service-icon">🏠</span>
+      <div class="service-name">Griha Pravesh</div>
+      <div class="service-telugu">గృహ ప్రవేశం</div>
+      <p class="service-desc">House Warming Ceremony. Sanctify your new home with Vedic rituals, invite positive energies and blessings of Vastu Devata.</p>
+    </div>
+
+    <div class="service-card">
+      <span class="service-icon">💍</span>
+      <div class="service-name">Vivah Puja</div>
+      <div class="service-telugu">వివాహం</div>
+      <p class="service-desc">Wedding Ceremony. Solemnize the sacred union of two souls with traditional Telugu wedding rituals and mantras.</p>
+    </div>
+
+    <div class="service-card">
+      <span class="service-icon">🧵</span>
+      <div class="service-name">Upanayanam</div>
+      <div class="service-telugu">ఉపనయనం</div>
+      <p class="service-desc">Sacred Thread Ceremony. Mark the spiritual beginning of a young boy's Vedic education with this auspicious rite of passage.</p>
+    </div>
+
+    <div class="service-card">
+      <span class="service-icon">📿</span>
+      <div class="service-name">Satyanarayan Vratam</div>
+      <div class="service-telugu">సత్యనారాయణ వ్రతం</div>
+      <p class="service-desc">Lord Vishnu Puja. Performed for prosperity, fulfillment of wishes, and blessings on auspicious occasions and milestones.</p>
+    </div>
+
+    <div class="service-card">
+      <span class="service-icon">🔥</span>
+      <div class="service-name">Homam</div>
+      <div class="service-telugu">హోమం</div>
+      <p class="service-desc">Sacred Fire Ritual. Harness the power of Agni Deva through Ganapathi Homam, Navagraha Homam, and more.</p>
+    </div>
+
+    <div class="service-card">
+      <span class="service-icon">👶</span>
+      <div class="service-name">Namakaranam</div>
+      <div class="service-telugu">నామకరణం</div>
+      <p class="service-desc">Naming Ceremony. Bestow an auspicious Vedic name upon your newborn with this sacred sanskar ritual.</p>
+    </div>
+
+    <div class="service-card">
+      <span class="service-icon">🌙</span>
+      <div class="service-name">Other Rituals</div>
+      <div class="service-telugu">ఇతర కార్యక్రమాలు</div>
+      <p class="service-desc">Seemantham, Annaprasana, Shashtipoorthi, Satyanarayana Katha, Vastu Shanti, Pitru Karma, and more.</p>
+    </div>
+
+    <div class="service-card">
+      <span class="service-icon">⭐</span>
+      <div class="service-name">Custom Pujas</div>
+      <div class="service-telugu">ప్రత్యేక పూజలు</div>
+      <p class="service-desc">Have a specific ceremony in mind? Contact Pandit Ranganatha Sastry to discuss personalized arrangements.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-section" id="booking">
+  <p class="section-label">బుకింగ్ • Book Now</p>
+  <h2 class="section-title">Book a Puja</h2>
+  <div class="section-underline"></div>
+
+  <div class="booking-grid">
+    <div class="booking-info">
+      <h3>Contact Details</h3>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-detail">
+          <strong>Phone</strong>
+          +91 XXXXX XXXXX
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-detail">
+          <strong>Location</strong>
+          Hyderabad, Telangana<br/>
+          Available across Hyderabad & Secunderabad
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div class="contact-detail">
+          <strong>Availability</strong>
+          All days including weekends<br/>
+          Muhurtham-based scheduling available
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">🗣</div>
+        <div class="contact-detail">
+          <strong>Languages</strong>
+          Telugu, Sanskrit, Hindi
+        </div>
+      </div>
+
+      <a href="https://wa.me/91XXXXXXXXXX" class="wa-btn" target="_blank">
+        💬 WhatsApp Us
+      </a>
+    </div>
+
+    <div>
+      <form id="bookingForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Full Name" required/>
+          </div>
+          <div>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required/>
+          </div>
+        </div>
+
+        <div>
+          <label for="puja">Select Puja / Ceremony</label>
+          <select id="puja" required>
+            <option value="">-- Select a Service --</option>
+            <option>Griha Pravesh (House Warming)</option>
+            <option>Vivah Puja (Wedding)</option>
+            <option>Upanayanam (Thread Ceremony)</option>
+            <option>Satyanarayan Vratam</option>
+            <option>Homam</option>
+            <option>Namakaranam (Naming Ceremony)</option>
+            <option>Seemantham</option>
+            <option>Annaprasana</option>
+            <option>Vastu Shanti</option>
+            <option>Other / Custom Puja</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" required/>
+          </div>
+          <div>
+            <label for="location">Venue / Area</label>
+            <input type="text" id="location" placeholder="e.g. Banjara Hills, Hyd"/>
+          </div>
+        </div>
+
+        <div>
+          <label for="message">Any Additional Details</label>
+          <textarea id="message" placeholder="Tell us more about your ceremony requirements..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">🙏 Send Booking Request</button>
+      </form>
+
+      <div class="form-success" id="successMsg">
+        🙏 <strong>Dhanyavadam!</strong> Your booking request has been received.<br/>
+        Pandit Ranganatha Sastry will contact you within 24 hours.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>ॐ श्री गणेशाय नमः • <span>Pandit Ranganatha Sastry</span> • Hyderabad, Telangana</p>
+  <p style="margin-top:0.5rem;">20+ Years of Vedic Service | © 2025 All Rights Reserved</p>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('bookingForm').style.display = 'none';
+    document.getElementById('successMsg').style.display = 'block';
+  }
+
+  // Set min date to today
+  const dateInput = document.getElementById('date');
+  const today = new Date().toISOString().split('T')[0];
+  dateInput.min = today;
+</script>
+
+</body>
+</html>
